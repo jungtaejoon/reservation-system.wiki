@@ -1,5 +1,4 @@
-## 1. REST의 등장
-#### Before REST
+## 1. Before REST
 네트워크 프로그래밍 연동을 위한 고민
 
 * RPC(Remote Procedure Call) - 보안, 네트워크 자원 활용 등에 제약이 있음
