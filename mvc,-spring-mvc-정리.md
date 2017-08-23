@@ -76,9 +76,23 @@
 
 ![web application mvc layer](https://i.stack.imgur.com/ca3in.png)
 
-> **Domain layer** - dunkirk.reservation.domain, dunkirk.resrvation.dto\
-> **User interface layer** - /WEB-INF/view/*.jsp\
-> **Web layer** - dunkirk.reservation.controller\
-> **Service layer** - dunkirk.reservation.service, dunkirk.reservation.service.impl\
-> **Data access layer** - dunkirk.reservation.dao, dunkirk.reservation.dao.impl
+> **Domain layer** \
+> : 해결하고자 하는 비즈니스 문제를 코드로 나타내며, 도메인의 비즈니스 규칙도 포함한다. \
+> -> dunkirk.reservation.domain, dunkirk.resrvation.dto
+>
+> **User interface layer** 
+> : application을 사용자에게 보여주는 역할 \
+> -> /WEB-INF/view/*.jsp 
+>
+> **Web layer** \
+> : 사용자를 웹 어플리케이션으로 안내하는 역할, 서비스 레이어와 HTTP를 연결해주는 통합 레이어 역할 \
+> -> dunkirk.reservation.controller 
+>
+> **Service layer** \
+> : application의 핵심이라 할 수 있으며, 대단위 인터페이스를 제공한다. \
+> -> dunkirk.reservation.service, dunkirk.reservation.service.impl 
+>
+> **Data access layer** \
+> : 시스템의 persistance와 데이터를 주고받는 역할 \
+> -> dunkirk.reservation.dao, dunkirk.reservation.dao.impl
 
